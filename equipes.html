@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Éclipse Gaming, équipes</title>
+<meta name="description" content="Les rosters d'Éclipse Gaming : joueurs, staff et palmarès de chaque équipe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== EN-TÊTE ===== -->
+<header class="site-header dark">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Éclipse Gaming, accueil">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#FFC400"/><circle cx="19" cy="29" r="19" fill="#0B0A08"/></svg>
+      <span class="brand-txt"><span class="brand-name">ÉCLIPSE</span><span class="brand-sub">GAMING</span></span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav" aria-label="Navigation principale">
+      <a href="equipes.html" aria-current="page">Équipes</a>
+      <a href="index.html#calendrier">Matchs</a>
+      <a href="index.html#actus">Actus</a>
+      <a href="index.html#boutique">Boutique</a>
+      <a href="index.html#partenaires">Partenaires</a>
+      <a class="btn btn-y nav-cta" href="index.html#recrutement">Rejoindre</a>
+    </nav>
+    <a class="btn btn-y cta" href="index.html#recrutement">Rejoindre</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== EN-TÊTE DE L'ÉQUIPE ===== -->
+<section class="team-hero dark">
+  <div class="moon" aria-hidden="true"></div>
+  <div class="wrap">
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div class="eyebrow crumb"><span>Équipes</span><span class="cur" data-team-name>Valorant</span></div>
+      <h1 data-team-name>Valorant</h1>
+    </div>
+    <div class="facts">
+      <div class="fact"><span>Format</span><b data-team-format>5 contre 5</b></div>
+      <div class="fact"><span>Titulaires</span><b data-team-slots>5 joueurs</b></div>
+      <div class="fact"><span>Division</span><b>[DIVISION]</b></div>
+      <div class="fact"><span>Saison</span><b>[SAISON]</b></div>
+    </div>
+    <nav class="tabs" aria-label="Choisir un jeu">
+      <a class="tab" data-team="valorant" href="#valorant" aria-current="true">Valorant</a>
+      <a class="tab" data-team="rocket-league" href="#rocket-league" aria-current="false">Rocket League</a>
+      <a class="tab" data-team="league-of-legends" href="#league-of-legends" aria-current="false">League of Legends</a>
+      <a class="tab" data-team="counter-strike-2" href="#counter-strike-2" aria-current="false">Counter-Strike 2</a>
+    </nav>
+  </div>
+</section>
+
+<!-- ===== ROSTER ===== -->
+<section class="section" style="padding-bottom:80px">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom:40px">
+      <div class="titles">
+        <div class="eyebrow">Joueurs</div>
+        <h2 class="h2">Le roster</h2>
+      </div>
+      <span class="count"><span data-team-slots>5 joueurs</span> · <span data-team-format>5 contre 5</span></span>
+    </div>
+    <div id="roster" class="roster"></div>
+  </div>
+</section>
+
+<!-- ===== STAFF ===== -->
+<section class="section bg-paper" style="padding-top:72px;padding-bottom:72px">
+  <div class="wrap">
+    <div class="titles" style="margin-bottom:36px">
+      <div class="eyebrow">Encadrement</div>
+      <h2 class="h2">Le staff</h2>
+    </div>
+    <div class="staff">
+      <div class="staff-card">
+        <div class="ph" style="--ph:#FFE48A"><span>Portrait staff</span></div>
+        <div class="player-info"><b>[Prénom Nom]</b><span>COACH</span></div>
+      </div>
+      <div class="staff-card">
+        <div class="ph" style="--ph:#FFD84D"><span>Portrait staff</span></div>
+        <div class="player-info"><b>[Prénom Nom]</b><span>MANAGER</span></div>
+      </div>
+      <div class="staff-card">
+        <div class="ph" style="--ph:#FFC400"><span>Portrait staff</span></div>
+        <div class="player-info"><b>[Prénom Nom]</b><span>ANALYSTE</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PALMARÈS ===== -->
+<section class="section" style="padding-top:72px;padding-bottom:72px">
+  <div class="wrap">
+    <div class="titles" style="margin-bottom:36px">
+      <div class="eyebrow">Résultats</div>
+      <h2 class="h2">Palmarès</h2>
+    </div>
+    <div class="honors">
+      <div class="honor"><span class="y">[ANNÉE]</span><span class="c">[Compétition]</span><span class="r">[RÉSULTAT]</span></div>
+      <div class="honor"><span class="y">[ANNÉE]</span><span class="c">[Compétition]</span><span class="r">[RÉSULTAT]</span></div>
+      <div class="honor"><span class="y">[ANNÉE]</span><span class="c">[Compétition]</span><span class="r">[RÉSULTAT]</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BANDEAU ===== -->
+<section class="cta-band bg-sun">
+  <div class="wrap">
+    <strong>Suis <span data-team-name>Valorant</span> match après match</strong>
+    <a class="btn btn-k" href="index.html#calendrier">Voir le calendrier →</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer mini-foot">
+  <div class="wrap">
+    <div class="brand">
+      <svg class="brand-mark" style="width:32px;height:32px" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#FFC400"/><circle cx="19" cy="29" r="19" fill="#070605"/></svg>
+      <span class="brand-name" style="color:#fff">ÉCLIPSE GAMING</span>
+    </div>
+    <span class="mono" style="font-size:12px">© 2026 Éclipse Gaming. Tous droits réservés.</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

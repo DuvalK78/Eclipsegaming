@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Éclipse Gaming</title>
+<meta name="description" content="Éclipse Gaming, structure e-sport : équipes, calendrier des matchs, actualités, boutique et recrutement.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== EN-TÊTE ===== -->
+<header class="site-header dark">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Éclipse Gaming, accueil">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#FFC400"/><circle cx="19" cy="29" r="19" fill="#0B0A08"/></svg>
+      <span class="brand-txt"><span class="brand-name">ÉCLIPSE</span><span class="brand-sub">GAMING</span></span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav" aria-label="Navigation principale">
+      <a href="equipes.html">Équipes</a>
+      <a href="#calendrier">Matchs</a>
+      <a href="#actus">Actus</a>
+      <a href="#boutique">Boutique</a>
+      <a href="#partenaires">Partenaires</a>
+      <a class="btn btn-y nav-cta" href="#recrutement">Rejoindre</a>
+    </nav>
+    <a class="btn btn-y cta" href="#recrutement">Rejoindre</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== HÉROS ===== -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="eyebrow" style="color:var(--sun)">Structure e-sport</div>
+      <h1>L’ombre<br>ne dure<br><em>pas.</em></h1>
+      <p>Éclipse Gaming est une structure e-sport. Des équipes engagées sur la scène compétitive, une communauté derrière chaque match.</p>
+      <div class="actions">
+        <a class="btn btn-y" href="equipes.html">Découvrir les équipes</a>
+        <a class="btn btn-o" href="#calendrier">Prochains matchs</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 720 720" role="img" aria-label="Éclipse solaire totale">
+        <defs>
+          <radialGradient id="corona" cx="360" cy="360" r="360" gradientUnits="userSpaceOnUse">
+            <stop offset="0.5" stop-color="#FFF3C2"/>
+            <stop offset="0.545" stop-color="#FFD84D"/>
+            <stop offset="0.6" stop-color="#FFB000" stop-opacity="0.6"/>
+            <stop offset="0.78" stop-color="#E07A00" stop-opacity="0.14"/>
+            <stop offset="1" stop-color="#E07A00" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="glint" cx="502" cy="238" r="52" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+            <stop offset="1" stop-color="#FFE48A" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle class="corona" cx="360" cy="360" r="360" fill="url(#corona)"/>
+        <circle cx="360" cy="360" r="188" fill="#0B0A08"/>
+        <circle cx="360" cy="360" r="262" fill="none" stroke="#FFC400" stroke-opacity="0.22" stroke-width="1"/>
+        <circle cx="360" cy="360" r="318" fill="none" stroke="#FFC400" stroke-opacity="0.14" stroke-width="2" stroke-dasharray="2 10"/>
+        <circle cx="502" cy="238" r="52" fill="url(#glint)"/>
+        <path d="M502 196 L507 233 L544 238 L507 243 L502 280 L497 243 L460 238 L497 233 Z" fill="#FFF8DC"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCHAIN MATCH ===== -->
+<section class="next bg-sun" aria-label="Prochain match">
+  <div class="wrap">
+    <span class="label">PROCHAIN MATCH</span>
+    <div class="teams-vs"><b>Éclipse</b><i>VS</i><b>[Adversaire]</b></div>
+    <span class="meta">[JEU] · [COMPÉTITION]</span>
+    <span class="meta strong">[DATE] · [HEURE]</span>
+    <a class="btn btn-k" href="#calendrier">Regarder en direct →</a>
+  </div>
+</section>
+
+<!-- ===== ÉQUIPES ===== -->
+<section id="equipes" class="section">
+  <div class="wrap">
+    <!-- Pour mettre de vraies photos : remplace le <span> d'un .ph par <img src="..." alt="..."> -->
+    <div class="section-head">
+      <div class="titles">
+        <div class="eyebrow">Rosters</div>
+        <h2 class="h2">Nos équipes</h2>
+      </div>
+      <a class="link-arrow" href="equipes.html">Tous les rosters →</a>
+    </div>
+    <div class="teams">
+      <a class="team-card card" href="equipes.html#valorant">
+        <div class="ph" style="--ph:#FFF1B8"><span>Photo du roster</span></div>
+        <div class="team-body">
+          <div class="team-name">Valorant</div>
+          <div class="team-meta">5 contre 5 · [DIVISION]</div>
+          <div class="go">Voir le roster →</div>
+        </div>
+      </a>
+      <a class="team-card card" href="equipes.html#rocket-league">
+        <div class="ph" style="--ph:#FFE48A"><span>Photo du roster</span></div>
+        <div class="team-body">
+          <div class="team-name">Rocket League</div>
+          <div class="team-meta">3 contre 3 · [DIVISION]</div>
+          <div class="go">Voir le roster →</div>
+        </div>
+      </a>
+      <a class="team-card card" href="equipes.html#league-of-legends">
+        <div class="ph" style="--ph:#FFC400"><span>Photo du roster</span></div>
+        <div class="team-body">
+          <div class="team-name">League of Legends</div>
+          <div class="team-meta">5 contre 5 · [DIVISION]</div>
+          <div class="go">Voir le roster →</div>
+        </div>
+      </a>
+      <a class="team-card card" href="equipes.html#counter-strike-2">
+        <div class="ph" style="--ph:#F29A00"><span>Photo du roster</span></div>
+        <div class="team-body">
+          <div class="team-name">Counter-Strike 2</div>
+          <div class="team-meta">5 contre 5 · [DIVISION]</div>
+          <div class="go">Voir le roster →</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACTUS ===== -->
+<section id="actus" class="section bg-paper">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="titles">
+        <div class="eyebrow">Médias</div>
+        <h2 class="h2">Actualités</h2>
+      </div>
+      <a class="link-arrow" href="#actus">Toutes les actus →</a>
+    </div>
+    <div class="news">
+      <a class="news-main" href="#actus">
+        <div class="ph dark-ph" style="--ph:#1C1812"><span>Visuel de l’article à la une</span></div>
+        <div>
+          <div class="news-meta"><span class="tag">RÉCAP</span><span class="date">[JJ.MM.AAAA]</span></div>
+          <h3>Le récap de la semaine</h3>
+          <p>Résultats, moments forts et coulisses de nos équipes, au même endroit.</p>
+        </div>
+      </a>
+      <div class="news-list">
+        <a class="news-item" href="#actus">
+          <div class="ph" style="--ph:#FFE48A"><span>Visuel</span></div>
+          <div class="txt"><span class="kind">ANNONCE</span><span class="t">Présentation du roster</span><span class="date">[JJ.MM.AAAA]</span></div>
+        </a>
+        <a class="news-item" href="#actus">
+          <div class="ph" style="--ph:#FFC400"><span>Visuel</span></div>
+          <div class="txt"><span class="kind">PARTENAIRE</span><span class="t">Un nouveau partenaire à nos côtés</span><span class="date">[JJ.MM.AAAA]</span></div>
+        </a>
+        <a class="news-item" href="#actus">
+          <div class="ph" style="--ph:#F29A00"><span>Visuel</span></div>
+          <div class="txt"><span class="kind">COULISSES</span><span class="t">Dans les coulisses du bootcamp</span><span class="date">[JJ.MM.AAAA]</span></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CALENDRIER ===== -->
+<section id="calendrier" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="titles">
+        <div class="eyebrow">Compétition</div>
+        <h2 class="h2">Calendrier</h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrer par jeu">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">Tous</button>
+        <button class="chip" type="button" data-filter="valorant" aria-pressed="false">Valorant</button>
+        <button class="chip" type="button" data-filter="rocket-league" aria-pressed="false">Rocket League</button>
+        <button class="chip" type="button" data-filter="league-of-legends" aria-pressed="false">League of Legends</button>
+        <button class="chip" type="button" data-filter="counter-strike-2" aria-pressed="false">Counter-Strike 2</button>
+      </div>
+    </div>
+    <div class="matches">
+      <div class="match" data-game="valorant">
+        <div class="m-date"><b>[JJ MOIS]</b><span>[HH:MM]</span></div>
+        <span class="m-game">VALORANT</span>
+        <div class="m-vs"><span>Éclipse</span><i>VS</i><span>[Adversaire]</span></div>
+        <span class="m-comp">[COMPÉTITION]</span>
+        <span class="pill">À VENIR</span>
+      </div>
+      <div class="match" data-game="rocket-league">
+        <div class="m-date"><b>[JJ MOIS]</b><span>[HH:MM]</span></div>
+        <span class="m-game">ROCKET LEAGUE</span>
+        <div class="m-vs"><span>Éclipse</span><i>VS</i><span>[Adversaire]</span></div>
+        <span class="m-comp">[COMPÉTITION]</span>
+        <span class="pill">À VENIR</span>
+      </div>
+      <div class="match" data-game="counter-strike-2">
+        <div class="m-date"><b>[JJ MOIS]</b><span>[HH:MM]</span></div>
+        <span class="m-game">COUNTER-STRIKE 2</span>
+        <div class="m-vs"><span>Éclipse</span><i>VS</i><span>[Adversaire]</span></div>
+        <span class="m-comp">[COMPÉTITION]</span>
+        <span class="pill">À VENIR</span>
+      </div>
+      <div class="match" data-game="league-of-legends">
+        <div class="m-date"><b>[JJ MOIS]</b><span>[HH:MM]</span></div>
+        <span class="m-game">LEAGUE OF LEGENDS</span>
+        <div class="m-vs"><span>Éclipse</span><i>[0 – 0]</i><span>[Adversaire]</span></div>
+        <span class="m-comp">[COMPÉTITION]</span>
+        <span class="pill done">TERMINÉ</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOUTIQUE ===== -->
+<section id="boutique" class="shop section bg-sun">
+  <div class="wrap">
+    <div class="shop-copy">
+      <div class="eyebrow on-sun">Boutique officielle</div>
+      <h2 class="h2">Collection Éclipse</h2>
+      <p>Maillots, hoodies et accessoires aux couleurs de la structure.</p>
+      <a class="btn btn-k" href="#boutique">Accéder à la boutique</a>
+    </div>
+    <div class="products">
+      <div class="product">
+        <div class="ph" style="--ph:#FFF1B8"><span>Photo produit</span></div>
+        <b>Maillot [SAISON]</b><span class="price">[PRIX] €</span>
+      </div>
+      <div class="product">
+        <div class="ph" style="--ph:#FFFFFF"><span>Photo produit</span></div>
+        <b>Hoodie Éclipse</b><span class="price">[PRIX] €</span>
+      </div>
+      <div class="product">
+        <div class="ph dark-ph" style="--ph:#0B0A08"><span>Photo produit</span></div>
+        <b>Casquette Éclipse</b><span class="price">[PRIX] €</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PARTENAIRES ===== -->
+<section id="partenaires" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="titles">
+        <div class="eyebrow">Partenaires</div>
+        <h2 class="h2">Ils jouent avec nous</h2>
+      </div>
+      <a class="link-arrow" href="#partenaires">Devenir partenaire →</a>
+    </div>
+    <div class="partners">
+      <div class="logo-slot">Logo partenaire</div>
+      <div class="logo-slot">Logo partenaire</div>
+      <div class="logo-slot">Logo partenaire</div>
+      <div class="logo-slot">Logo partenaire</div>
+      <div class="logo-slot">Logo partenaire</div>
+      <div class="logo-slot">Logo partenaire</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RECRUTEMENT ===== -->
+<section id="recrutement" class="recruit">
+  <div class="wrap">
+    <div class="titles">
+      <div class="eyebrow" style="color:var(--sun)">Recrutement</div>
+      <h2 class="h2">Rejoins<br>l’<em>Éclipse</em></h2>
+    </div>
+    <div class="roles">
+      <div class="role">
+        <h3>Joueurs</h3>
+        <p>Candidate pour intégrer l’un de nos rosters.</p>
+        <a href="#recrutement">POSTULER →</a>
+      </div>
+      <div class="role">
+        <h3>Staff</h3>
+        <p>Coachs, analystes, managers : construis la structure avec nous.</p>
+        <a href="#recrutement">POSTULER →</a>
+      </div>
+      <div class="role">
+        <h3>Créateurs</h3>
+        <p>Streameurs et vidéastes qui portent nos couleurs.</p>
+        <a href="#recrutement">POSTULER →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== PIED DE PAGE ===== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#FFC400"/><circle cx="19" cy="29" r="19" fill="#070605"/></svg>
+          <span class="brand-txt"><span class="brand-name">ÉCLIPSE</span><span class="brand-sub">GAMING</span></span>
+        </div>
+        <p>Structure e-sport. Des équipes, une communauté, une même lumière.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Structure</h4>
+        <a href="equipes.html">Équipes</a>
+        <a href="#calendrier">Matchs</a>
+        <a href="#actus">Actualités</a>
+        <a href="#boutique">Boutique</a>
+      </div>
+      <div class="foot-col">
+        <h4>Communauté</h4>
+        <!-- Remplace les "#" par les vraies adresses de tes réseaux -->
+        <a href="#">YouTube</a>
+        <a href="#">Twitch</a>
+        <a href="#">X</a>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Discord</a>
+      </div>
+      <div class="foot-col">
+        <h4>Informations</h4>
+        <a href="#partenaires">Partenaires</a>
+        <a href="#recrutement">Recrutement</a>
+        <a href="#">Contact</a>
+        <a href="#">Mentions légales</a>
+        <a href="#">Confidentialité</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Éclipse Gaming. Tous droits réservés.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
